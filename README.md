@@ -2,7 +2,7 @@
 
 [![Architecture diagram of probablyapigeon/society_art_xembra_termux](https://gitdiagram.com/probablyapigeon/society_art_xembra_termux/diagram.png)](https://gitdiagram.com/probablyapigeon/society_art_xembra_termux?utm_source=readme&utm_medium=picture)
 
-Glass-box adaptive cognitive runtime, `.xc` specification interpreter, and Stage 1–8 empirical laboratory built and executed natively on Android via Termux.
+Glass-box adaptive cognitive runtime, `.xc` specification interpreter, and Stage 1–9 empirical laboratory built and executed natively on Android via Termux.
 
 ## Interactive Commands (`python run_xembra.py`)
 - **Stage 1 (`/commutator`):** Non-commuting operator-order sweeps (`Focus -> Volition` vs. `Volition -> Focus`)
