@@ -137,6 +137,20 @@ def reply(user_input):
         chords = " to ".join(m["chord"] for m in states)
         return f"[Stage 6 Call-and-Response Duet complete ({chords}) | saved to xembra_duet.wav]"
 
+    if cmd.startswith("/triad") or cmd.startswith("/nbody"):
+        parts = user_input.strip().split()
+        turns = 6
+        for p in parts[1:]:
+            if p.isdigit():
+                turns = max(3, min(18, int(p)))
+        canvas, rec, saved_txt = morph_mod.run_three_body_society(turns=turns, live_rt=xc_rt)
+        return (
+            f"=== Stage 9 Three-Body Resonance [Mara (Magenta) + XembraCore (Cyan) + Solis (Green) | Lagrange Core (Gold)] ===\n"
+            f"{canvas}\n"
+            f"[Coherence={rec['triadic_coherence']} | Mean Pairwise Div={rec['mean_pairwise_div']} | Lagrange Nodes={rec['lagrange_nodes']} | Density={rec['occupancy_density']}]\n"
+            f"[Auto-saved triadic snapshot -> {saved_txt} | logged -> nbody_trace.jsonl]"
+        )
+
     if cmd.startswith("/decode"):
         return morph_mod.decode_live_state(xc_rt)
 
@@ -330,7 +344,7 @@ def reply(user_input):
     return out
 
 print(f"XEMBRA + XC Runtime [{xc_rt.name} v{xc_rt.version} | seed={xc_rt.seed}] online!")
-print("Commands: /art, /save_art, /society_art, /perturb, /ablate, /research, /gallery, /decode, /why, /hear [sec], /load file.xc, /society, /duet, /commutator, /state, /trace, /music, /chime, /listen, /save, /quit")
+print("Commands: /art, /save_art, /society_art, /triad, /perturb, /ablate, /research, /gallery, /decode, /why, /hear [sec], /load file.xc, /society, /duet, /commutator, /state, /trace, /music, /chime, /listen, /save, /quit")
 while True:
     txt = input(f"{xc_rt.name}:: ")
     if not txt:

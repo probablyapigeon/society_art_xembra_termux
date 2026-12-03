@@ -600,7 +600,7 @@ def build_research_dashboard(export_md=False):
         gallery_count = len([f for f in os.listdir("art_gallery") if f.endswith(".txt")])
 
     lines = [
-        "=== XEMBRA Stage 1-8 Empirical Research Dashboard ===",
+        "=== XEMBRA Stage 1-9 Empirical Research Dashboard ===",
     ]
 
     # Stage 1: Commutator
@@ -699,11 +699,22 @@ def build_research_dashboard(export_md=False):
     else:
         lines.append("[Stage 8 | Perturb    ] Runs=0 (run /perturb to populate)")
 
+    nbody_rows = _read_jsonl("nbody_trace.jsonl")
+    if nbody_rows:
+        cohs = [float(r.get("triadic_coherence", 0.0)) for r in nbody_rows]
+        pdivs = [float(r.get("mean_pairwise_div", 0.0)) for r in nbody_rows]
+        lnodes = [int(r.get("lagrange_nodes", 0)) for r in nbody_rows]
+        lines.append(
+            f"[Stage 9 | N-Body     ] Triads={len(nbody_rows)} | Mean Coherence={sum(cohs)/len(cohs):.4f} | Pairwise Div={sum(pdivs)/len(pdivs):.4f} | Avg Lagrange Nodes={sum(lnodes)/len(lnodes):.1f}"
+        )
+    else:
+        lines.append("[Stage 9 | N-Body     ] Triads=0 (run /triad to populate)")
+
     summary_text = "\n".join(lines)
 
     if export_md:
         md_lines = [
-            "# XEMBRA Stage 1–8 Empirical Research Summary",
+            "# XEMBRA Stage 1–9 Empirical Research Summary",
             f"- **Generated (UTC):** `{datetime.now(timezone.utc).isoformat()}`",
             "",
             "```text",
@@ -876,3 +887,174 @@ def decode_live_state(core_rt):
         f"4. Cross-Modal Translation -> Geometry: [Arms={arms}, Twist={twist:+.4f}rad] | Harmony: [{chord}]"
     )
     return "\n".join(lines)
+
+
+def grow_triadic_lattice(agents_data, coherence, mean_div, width=51, height=23):
+    """
+    Stage 9 N-Body / Three-Body Morphogenesis:
+    Couples 3 stateful .xc agents at equilateral vertices with a central Lagrange core.
+    """
+    MAGENTA = "\033[95m"
+    CYAN = "\033[96m"
+    GREEN = "\033[92m"
+    GOLD = "\033[93m"
+
+    poles = [
+        (width * 0.25, height * 0.28, MAGENTA, ("·", "∘", "✦", "◈")),
+        (width * 0.75, height * 0.28, CYAN,    (":", "∘", "✧", "❂")),
+        (width * 0.50, height * 0.78, GREEN,   ("·", "∘", "✶", "✺")),
+    ]
+
+    fields_cfg = []
+    for idx, ag in enumerate(agents_data[:3]):
+        p = list(ag["psi"]) + [0.5] * 5
+        dn = float(ag["dn"])
+        arms = max(3, min(9, int(4 + round(p[3] * 4))))
+        sign = 1.0 if idx == 0 else (-1.0 if idx == 1 else 0.5)
+        twist = sign * ((dn * 15.0) + (p[4] - p[2]) * 1.1)
+        scale = 0.52 + (p[0] + p[2]) * 0.20
+        cx, cy, col, glyphs = poles[idx]
+        fields_cfg.append((cx, cy, arms, twist, scale, col, glyphs))
+
+    bx = sum(c[0] for c in fields_cfg) / 3.0
+    by = sum(c[1] for c in fields_cfg) / 3.0
+
+    owner = [[0 for _ in range(width)] for _ in range(height)]   # 0=empty, 1..3=agent, 4=triadic core
+    energy = [[0.0 for _ in range(width)] for _ in range(height)]
+
+    for y in range(height):
+        for x in range(width):
+            vals = []
+            for cx, cy, arms, twist, scale, _, _ in fields_cfg:
+                dx = (x - cx) / (width * 0.34)
+                dy = ((y - cy) * 1.90) / (height * 0.88)
+                r = math.sqrt(dx * dx + dy * dy)
+                theta = math.atan2(dy, dx) + twist * r
+                f = math.exp(-((r / max(0.24, scale)) ** 1.8)) * (
+                    0.56 + 0.32 * math.cos(arms * theta) + 0.14 * math.sin(r * 6.0)
+                )
+                vals.append(f)
+
+            # Barycenter Lagrange resonance zone where all 3 bodies couple
+            bdx = (x - bx) / (width * 0.22)
+            bdy = ((y - by) * 1.90) / (height * 0.55)
+            br = math.sqrt(bdx * bdx + bdy * bdy)
+            lagrange = (sum(vals) / 3.0) + coherence * 0.42 * math.exp(-(br ** 2))
+
+            active_count = sum(1 for v in vals if v >= 0.19)
+            if active_count >= 2 and lagrange >= 0.36:
+                owner[y][x] = 4
+                energy[y][x] = min(1.0, lagrange)
+            elif active_count >= 1 and lagrange >= 0.40:
+                owner[y][x] = 4
+                energy[y][x] = min(1.0, lagrange * 0.9)
+            else:
+                best_v = max(vals)
+                if best_v >= 0.19:
+                    owner[y][x] = vals.index(best_v) + 1
+                    energy[y][x] = min(1.0, best_v)
+
+    total_cells = width * height
+    occ_counts = [sum(1 for r in owner for v in r if v == k) for k in (1, 2, 3, 4)]
+    occupied = sum(occ_counts)
+    lagrange_nodes = occ_counts[3]
+
+    border = "+" + ("-" * width) + "+"
+    lines = [border]
+    for y in range(height):
+        row_chars = []
+        for x in range(width):
+            ow = owner[y][x]
+            en = energy[y][x]
+            if ow == 0:
+                row_chars.append(" ")
+            elif ow == 4:
+                ch = "❖" if en >= 0.66 else ("✦" if en >= 0.52 else "═")
+                row_chars.append(f"{GOLD}{ch}{RESET}")
+            else:
+                _, _, _, _, _, col, glyphs = fields_cfg[ow - 1]
+                g_idx = 3 if en >= 0.72 else (2 if en >= 0.52 else (1 if en >= 0.34 else 0))
+                row_chars.append(f"{col}{glyphs[g_idx]}{RESET}")
+        lines.append("|" + "".join(row_chars) + "|")
+    lines.append(border)
+
+    stats = {
+        "agents": [a["name"] for a in agents_data[:3]],
+        "mean_pairwise_div": round(mean_div, 4),
+        "triadic_coherence": round(coherence, 4),
+        "lagrange_nodes": lagrange_nodes,
+        "occupancy_density": round(occupied / total_cells, 4),
+        "territory_shares": [round(c / max(1, occupied), 3) for c in occ_counts[:3]],
+        "arms": "/".join(str(c[2]) for c in fields_cfg),
+        "twist_rad": round(sum(abs(c[3]) for c in fields_cfg) / 3.0, 4),
+        "spatial_entropy": round(coherence * 2.6, 4),
+        "bilateral_symmetry": round(1.0 - min(0.9, (max(occ_counts[:3]) - min(occ_counts[:3])) / max(1, occupied)), 4),
+    }
+    return "\n".join(lines), stats
+
+
+def run_three_body_society(turns=6, live_rt=None):
+    """
+    Runs a 3-body coupled society loop (Mara + XembraCore + Solis) and projects their triadic lattice.
+    """
+    import society_sim
+    agents = [
+        society_sim.CoupledAgent("mara.xc" if os.path.exists("mara.xc") else None, "Mara", seed_offset=0),
+        society_sim.CoupledAgent("xembra.xc" if os.path.exists("xembra.xc") else None, "XembraCore", seed_offset=101),
+        society_sim.CoupledAgent("solis.xc" if os.path.exists("solis.xc") else None, "Solis", seed_offset=202),
+    ]
+    if live_rt is not None:
+        agents[1].rt = live_rt
+
+    last_msgs = [
+        "Resonating from the first vertex.",
+        "Holding steady at the second vertex.",
+        "Weaving the third harmonic vertex.",
+    ]
+    last_acts = ["HELP", "HELP", "HELP"]
+
+    for t in range(turns):
+        idx = t % 3
+        p1 = (idx + 1) % 3
+        p2 = (idx + 2) % 3
+        combined_msg = f"{last_msgs[p1]} | {last_msgs[p2]}"
+        peer_act = "HELP" if "HELP" in (last_acts[p1], last_acts[p2]) else last_acts[p1]
+        last_msgs[idx] = agents[idx].sense_and_step(combined_msg, peer_act, coupled=True)
+        last_acts[idx] = getattr(agents[idx].rt, "last_action", "HELP")
+
+    # Compute 3-body pairwise divergences
+    pairs = [(0, 1), (1, 2), (2, 0)]
+    divs = []
+    for i, j in pairs:
+        pi = agents[i].rt.psi
+        pj = agents[j].rt.psi
+        m = min(len(pi), len(pj))
+        d = sum((float(pi[k]) - float(pj[k])) ** 2 for k in range(m)) ** 0.5
+        divs.append(d)
+
+    mean_div = sum(divs) / 3.0
+    coherence = 1.0 / (1.0 + max(0.0, mean_div) * 2.5)
+
+    agents_data = [
+        {
+            "name": ag.name,
+            "psi": [float(x) for x in ag.rt.psi],
+            "dn": float(ag.rt.last_measures.get("DN", 0.06)),
+        }
+        for ag in agents
+    ]
+
+    canvas, stats = grow_triadic_lattice(agents_data, coherence, mean_div)
+    rec = {
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "turns": turns,
+        "pairwise_divs": [round(d, 4) for d in divs],
+        **stats,
+    }
+    with open("nbody_trace.jsonl", "a", encoding="utf-8") as f:
+        f.write(json.dumps(rec) + "\n")
+
+    plain_p, _ = export_world_art(
+        "triad_mara_xembra_solis", turns, "triadic", "three-body-resonance", mean_div, canvas, stats
+    )
+    return canvas, rec, plain_p
