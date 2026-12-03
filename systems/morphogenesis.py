@@ -797,3 +797,82 @@ def browse_art_gallery(arg=""):
     catalog_lines.append("\nTip: Type '/gallery 2' to inspect another piece or '/gallery all' for a 3-piece showcase.")
     return "\n".join(catalog_lines)
 
+def decode_live_state(core_rt):
+    """
+    Glass-Box Real-Time Decoder (/decode):
+    Displays the live numerical-to-symbolic translation layers from .xc state numbers
+    to English affect, policy selection, spatial lattice, and musical harmony.
+    """
+    names = list(getattr(core_rt, "field_names", ["trust", "fear", "loyalty", "curiosity", "resentment"]))
+    psi = [float(x) for x in getattr(core_rt, "psi", [0.0] * len(names))]
+    measures = getattr(core_rt, "last_measures", {}) or {}
+    scores = getattr(core_rt, "last_scores", {}) or {}
+    dn = float(measures.get("DN", 0.06))
+    action = getattr(core_rt, "last_action", "HELP")
+    agent_name = getattr(core_rt, "name", "XembraCore")
+    xc_file = getattr(core_rt, "xc_path", "xembra.xc") or "xembra.xc"
+
+    # Layer 1: Coordinate-by-coordinate numerical -> semantic interpretation
+    descriptors = {
+        "trust": ("deep trust", "open trust", "guarded", "distrustful"),
+        "fear": ("high alarm", "elevated tension", "settled", "deeply calm"),
+        "loyalty": ("devoted bond", "steady bond", "detached", "resistant"),
+        "curiosity": ("vivid exploration", "active inquiry", "resting", "withdrawn"),
+        "resentment": ("sharp friction", "mild friction", "forgiving", "softened"),
+    }
+
+    lines = [
+        f"=== Glass-Box Live State Decoder [{agent_name} | spec={xc_file}] ===",
+        "1. Continuous State Vector (Psi Numbers -> Semantic Polarity):",
+    ]
+    for i, val in enumerate(psi):
+        fname = names[i] if i < len(names) else f"dim_{i}"
+        labels = descriptors.get(fname, ("high positive", "mild positive", "mild negative", "deep negative"))
+        if val >= 0.55:
+            tag = labels[0]
+        elif val >= 0.05:
+            tag = labels[1]
+        elif val >= -0.45:
+            tag = labels[2]
+        else:
+            tag = labels[3]
+        bar_len = int(round((val + 1.0) * 10))
+        bar = "█" * max(0, min(20, bar_len)) + "·" * max(0, 20 - min(20, bar_len))
+        lines.append(f"   {fname:<11}: {val:+.4f}  [{bar}] -> {tag}")
+
+    # Layer 2: Non-commutative operator discrepancy regime
+    if dn >= 0.085:
+        dn_regime = "HIGH TENSION (poetic / liminal / deep-affect voice)"
+    elif dn >= 0.068:
+        dn_regime = "MODERATE SHIMMER (reflective / glimmer voice)"
+    else:
+        dn_regime = "LOW DISCREPANCY (grounded / direct conversational voice)"
+    lines.append(f"2. Operator Discrepancy (DN = {dn:.5f}) -> {dn_regime}")
+
+    # Layer 3: Policy competition scores
+    if scores:
+        ranked = sorted(scores.items(), key=lambda kv: float(kv[1]), reverse=True)
+        score_str = " | ".join(
+            f"{k}={float(v):.3f}{'*' if k == action else ''}" for k, v in ranked
+        )
+    else:
+        score_str = f"{action}* (default active policy)"
+    lines.append(f"3. Policy Arbitration (Numbers -> Action) -> {score_str}")
+
+    # Layer 4: Cross-modal symbolic projection (English + Geometry + Music)
+    p = psi + [0.5] * 5
+    arms = max(3, min(9, int(4 + round(p[3] * 4))))
+    twist = (dn * 18.0) + (p[4] - p[2]) * 1.4
+    if p[1] > 0.25:
+        chord = "Dm9 (D Dorian)"
+    elif dn >= 0.085:
+        chord = "Fmaj7 (F Lydian)"
+    elif p[0] >= 0.65:
+        chord = "Cmaj9 (C Ionian)"
+    else:
+        chord = "G9 (G Mixolydian)"
+
+    lines.append(
+        f"4. Cross-Modal Translation -> Geometry: [Arms={arms}, Twist={twist:+.4f}rad] | Harmony: [{chord}]"
+    )
+    return "\n".join(lines)

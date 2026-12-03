@@ -137,6 +137,9 @@ def reply(user_input):
         chords = " to ".join(m["chord"] for m in states)
         return f"[Stage 6 Call-and-Response Duet complete ({chords}) | saved to xembra_duet.wav]"
 
+    if cmd.startswith("/decode"):
+        return morph_mod.decode_live_state(xc_rt)
+
     if cmd.startswith("/gallery"):
         parts = user_input.strip().split(maxsplit=1)
         arg = parts[1] if len(parts) > 1 else ""
@@ -327,7 +330,7 @@ def reply(user_input):
     return out
 
 print(f"XEMBRA + XC Runtime [{xc_rt.name} v{xc_rt.version} | seed={xc_rt.seed}] online!")
-print("Commands: /art, /save_art, /society_art, /perturb, /ablate, /research, /gallery, /why, /hear [sec], /load file.xc, /society, /duet, /commutator, /state, /trace, /music, /chime, /listen, /save, /quit")
+print("Commands: /art, /save_art, /society_art, /perturb, /ablate, /research, /gallery, /decode, /why, /hear [sec], /load file.xc, /society, /duet, /commutator, /state, /trace, /music, /chime, /listen, /save, /quit")
 while True:
     txt = input(f"{xc_rt.name}:: ")
     if not txt:
