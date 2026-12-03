@@ -1,0 +1,355 @@
+[2026-07-10 01:09:11] Evolution points updated: 2.0
+[2026-07-10 01:09:11] Curiosity: 51, Sleep state: awake, Energy: 100
+[2026-07-10 01:28:35] Evolution points updated: 2.0
+[2026-07-10 01:28:35] Curiosity: 51, Sleep state: awake, Energy: 100
+[2026-07-10 01:28:35] Evolution effects applied at level 0: personality={'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}, curiosity=51, energy=100
+[2026-07-10 03:21:52] Mood updated: bright | time_state=deepnight, energy=100, curiosity=50, sleep_state=awake
+[2026-07-10 03:21:52] Evolution points updated: 2.0
+[2026-07-10 03:21:52] Curiosity: 51, Sleep state: awake, Energy: 100
+[2026-07-10 03:21:52] Evolution effects applied at level 0: personality={'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}, curiosity=51, energy=100
+[2026-07-10 03:25:26] Mood updated: bright | time_state=deepnight, energy=98, curiosity=51, sleep_state=awake
+[2026-07-10 03:25:26] Evolution points updated: 4.0
+[2026-07-10 03:25:26] Curiosity: 52, Sleep state: awake, Energy: 98
+[2026-07-10 03:25:26] Evolution effects applied at level 0: personality={'kindness': 0.73, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.525}, curiosity=52, energy=98
+[2026-07-10 03:26:54] Mood updated: bright | time_state=deepnight, energy=96, curiosity=52, sleep_state=awake
+[2026-07-10 03:26:54] Evolution points updated: 6.0
+[2026-07-10 03:26:54] Curiosity: 53, Sleep state: awake, Energy: 96
+[2026-07-10 03:26:54] Evolution effects applied at level 0: personality={'kindness': 0.76, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.55}, curiosity=53, energy=96
+[2026-07-10 03:27:10] Mood updated: bright | time_state=deepnight, energy=94, curiosity=53, sleep_state=awake
+[2026-07-10 03:27:10] Evolution points updated: 8.0
+[2026-07-10 03:27:10] Curiosity: 54, Sleep state: awake, Energy: 94
+[2026-07-10 03:27:10] Evolution effects applied at level 0: personality={'kindness': 0.79, 'curiosity': 0.9, 'silliness': 0.62, 'calmness': 0.5750000000000001}, curiosity=54, energy=94
+[2026-07-10 03:39:31] Mood updated: bright | time_state=deepnight, energy=100, curiosity=50, sleep_state=awake
+[2026-07-10 03:39:31] Workspace selected: analysis | mood=bright, curiosity=51, energy=100, strongest_topic=music, interest_value=0
+[2026-07-10 03:39:31] Topic interest updated: topic=general, interest=5, reason=interaction, curiosity=53
+[2026-07-10 03:39:31] Memory decay: decayed=[], forgotten=[], decay_rate=0.02
+[2026-07-10 03:39:31] Drift applied: personality={'kindness': 0.7024999999999999, 'curiosity': 0.9, 'silliness': 0.602, 'calmness': 0.5015}, drift_amount=0.005, reason=deepnight, time_state=deepnight, mood=bright, curiosity=53, energy=100
+[2026-07-10 03:39:31] Evolution points updated: 2.0
+[2026-07-10 03:39:31] Curiosity: 53, Sleep state: awake, Energy: 100
+[2026-07-10 03:39:31] Evolution effects applied at level 0: personality={'kindness': 0.7024999999999999, 'curiosity': 0.9, 'silliness': 0.602, 'calmness': 0.5015}, curiosity=53, energy=100
+[2026-07-10 03:39:31] Semantic override triggered: rule=None, input='override_check', output='override_check', mood=bright, sleep_state=awake, personality={'kindness': 0.7324999999999999, 'curiosity': 0.9, 'silliness': 0.602, 'calmness': 0.5265}, emotional_memory={'positive': 0, 'negative': 0, 'affection': 0, 'chaos': 0, 'comfort': 0}, identity={'self_worth': 0.5, 'self_coherence': 0.5, 'bond_imprint': 0.5, 'memory_depth': 0.0, 'identity_age': 0.001}
+[2026-07-12 20:50:02] Workspace selected: reflection
+[2026-07-12 20:50:02] Mood updated: bright
+[2026-07-12 20:50:02] Evolution points updated: 2.0
+[2026-07-12 20:50:02] Evolution effects applied at level 0
+[2026-07-12 20:50:02] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 20:50:02] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-07-12 21:23:46] Workspace selected: reflection
+[2026-07-12 21:23:46] Mood updated: bright
+[2026-07-12 21:23:46] Evolution points updated: 2.0
+[2026-07-12 21:23:46] Evolution effects applied at level 0
+[2026-07-12 21:23:46] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 21:23:46] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-07-12 21:40:00] Workspace selected: reflection
+[2026-07-12 21:40:00] Mood updated: bright
+[2026-07-12 21:40:00] Evolution points updated: 2.0
+[2026-07-12 21:40:00] Evolution effects applied at level 0
+[2026-07-12 21:40:00] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 21:40:00] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-07-12 22:33:27] Workspace selected: analysis
+[2026-07-12 22:33:27] Mood updated: bright
+[2026-07-12 22:33:27] Evolution points updated: 4.0
+[2026-07-12 22:33:27] Evolution effects applied at level 0
+[2026-07-12 22:33:27] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 22:33:27] Drift applied: {'kindness': 0.7014999999999999, 'curiosity': 0.9, 'silliness': 0.6012, 'calmness': 0.5009}
+[2026-07-12 22:33:44] Workspace selected: analysis
+[2026-07-12 22:33:44] Mood updated: bright
+[2026-07-12 22:33:44] Evolution points updated: 6.0
+[2026-07-12 22:33:44] Evolution effects applied at level 0
+[2026-07-12 22:33:44] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 22:33:44] Drift applied: {'kindness': 0.7029999999999998, 'curiosity': 0.9, 'silliness': 0.6023999999999999, 'calmness': 0.5018}
+[2026-07-12 22:34:27] Workspace selected: analysis
+[2026-07-12 22:34:27] Mood updated: bright
+[2026-07-12 22:34:27] Evolution points updated: 8.0
+[2026-07-12 22:34:27] Evolution effects applied at level 0
+[2026-07-12 22:34:27] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 22:34:27] Drift applied: {'kindness': 0.7044999999999998, 'curiosity': 0.9, 'silliness': 0.6035999999999999, 'calmness': 0.5027}
+[2026-07-12 22:37:25] Workspace selected: analysis
+[2026-07-12 22:37:25] Mood updated: bright
+[2026-07-12 22:37:25] Evolution points updated: 9.0
+[2026-07-12 22:37:25] Evolution effects applied at level 0
+[2026-07-12 22:37:25] Memory decay: decayed=[], forgotten=[]
+[2026-07-12 22:37:25] Drift applied: {'kindness': 0.7059999999999997, 'curiosity': 0.9, 'silliness': 0.6047999999999999, 'calmness': 0.5036}
+[2026-12-03 10:02:28] Workspace selected: reflection
+[2026-12-03 10:02:28] Mood updated: bright
+[2026-12-03 10:02:28] Evolution points updated: 2.0
+[2026-12-03 10:02:28] Evolution effects applied at level 0
+[2026-12-03 10:02:28] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:02:28] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:04:27] Workspace selected: reflection
+[2026-12-03 10:04:27] Mood updated: bright
+[2026-12-03 10:04:27] Evolution points updated: 2.0
+[2026-12-03 10:04:27] Evolution effects applied at level 0
+[2026-12-03 10:04:27] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:04:27] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:05:41] Workspace selected: analysis
+[2026-12-03 10:05:41] Mood updated: bright
+[2026-12-03 10:05:41] Evolution points updated: 4.0
+[2026-12-03 10:05:41] Evolution effects applied at level 0
+[2026-12-03 10:05:41] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:05:41] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:05:54] Workspace selected: analysis
+[2026-12-03 10:05:54] Mood updated: bright
+[2026-12-03 10:05:54] Evolution points updated: 6.0
+[2026-12-03 10:05:54] Evolution effects applied at level 0
+[2026-12-03 10:05:54] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:05:54] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:06:01] Workspace selected: analysis
+[2026-12-03 10:06:01] Mood updated: bright
+[2026-12-03 10:06:01] Evolution points updated: 8.0
+[2026-12-03 10:06:01] Evolution effects applied at level 0
+[2026-12-03 10:06:01] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:06:01] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:06:07] Workspace selected: analysis
+[2026-12-03 10:06:07] Mood updated: bright
+[2026-12-03 10:06:07] Evolution points updated: 9.0
+[2026-12-03 10:06:07] Evolution effects applied at level 0
+[2026-12-03 10:06:07] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:06:07] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:06:10] Workspace selected: analysis
+[2026-12-03 10:06:10] Mood updated: bright
+[2026-12-03 10:06:10] Evolution points updated: 10.0
+[2026-12-03 10:06:10] Evolution effects applied at level 0
+[2026-12-03 10:06:10] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:06:10] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:07:28] Workspace selected: analysis
+[2026-12-03 10:07:28] Mood updated: bright
+[2026-12-03 10:07:28] Evolution points updated: 11.0
+[2026-12-03 10:07:28] Evolution effects applied at level 0
+[2026-12-03 10:07:28] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:07:28] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:12:19] Workspace selected: reflection
+[2026-12-03 10:12:19] Mood updated: bright
+[2026-12-03 10:12:19] Evolution points updated: 2.0
+[2026-12-03 10:12:19] Evolution effects applied at level 0
+[2026-12-03 10:12:19] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:12:19] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:13:12] Workspace selected: analysis
+[2026-12-03 10:13:12] Mood updated: bright
+[2026-12-03 10:13:12] Evolution points updated: 4.0
+[2026-12-03 10:13:12] Evolution effects applied at level 0
+[2026-12-03 10:13:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:13:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:16:22] Workspace selected: reflection
+[2026-12-03 10:16:22] Mood updated: bright
+[2026-12-03 10:16:22] Evolution points updated: 2.0
+[2026-12-03 10:16:22] Evolution effects applied at level 0
+[2026-12-03 10:16:22] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:16:22] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:27:36] Workspace selected: analysis
+[2026-12-03 10:27:36] Mood updated: bright
+[2026-12-03 10:27:36] Evolution points updated: 3.909090909090909
+[2026-12-03 10:27:36] Evolution effects applied at level 0
+[2026-12-03 10:27:36] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:27:36] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:27:48] Workspace selected: analysis
+[2026-12-03 10:27:48] Mood updated: bright
+[2026-12-03 10:27:48] Evolution points updated: 5.909090909090909
+[2026-12-03 10:27:48] Evolution effects applied at level 0
+[2026-12-03 10:27:48] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:27:48] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:27:53] Workspace selected: analysis
+[2026-12-03 10:27:53] Mood updated: bright
+[2026-12-03 10:27:53] Evolution points updated: 7.909090909090909
+[2026-12-03 10:27:53] Evolution effects applied at level 0
+[2026-12-03 10:27:53] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:27:53] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:28:04] Workspace selected: analysis
+[2026-12-03 10:28:04] Mood updated: bright
+[2026-12-03 10:28:04] Evolution points updated: 8.90909090909091
+[2026-12-03 10:28:04] Evolution effects applied at level 0
+[2026-12-03 10:28:04] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:28:04] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:29:43] Workspace selected: reflection
+[2026-12-03 10:29:43] Mood updated: bright
+[2026-12-03 10:29:43] Evolution points updated: 2.0
+[2026-12-03 10:29:43] Evolution effects applied at level 0
+[2026-12-03 10:29:43] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:29:43] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:29:54] Workspace selected: analysis
+[2026-12-03 10:29:54] Mood updated: bright
+[2026-12-03 10:29:54] Evolution points updated: 4.0
+[2026-12-03 10:29:54] Evolution effects applied at level 0
+[2026-12-03 10:29:54] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:29:54] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:29:59] Workspace selected: analysis
+[2026-12-03 10:29:59] Mood updated: bright
+[2026-12-03 10:29:59] Evolution points updated: 6.0
+[2026-12-03 10:29:59] Evolution effects applied at level 0
+[2026-12-03 10:29:59] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:29:59] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:30:07] Workspace selected: analysis
+[2026-12-03 10:30:07] Mood updated: bright
+[2026-12-03 10:30:07] Evolution points updated: 7.666666666666667
+[2026-12-03 10:30:07] Evolution effects applied at level 0
+[2026-12-03 10:30:07] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:30:07] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:30:15] Workspace selected: analysis
+[2026-12-03 10:30:15] Mood updated: bright
+[2026-12-03 10:30:15] Evolution points updated: 8.666666666666668
+[2026-12-03 10:30:15] Evolution effects applied at level 0
+[2026-12-03 10:30:15] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:30:15] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:30:33] Workspace selected: analysis
+[2026-12-03 10:30:33] Mood updated: bright
+[2026-12-03 10:30:33] Evolution points updated: 9.666666666666668
+[2026-12-03 10:30:33] Evolution effects applied at level 0
+[2026-12-03 10:30:33] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:30:33] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:33:43] Workspace selected: reflection
+[2026-12-03 10:33:43] Mood updated: bright
+[2026-12-03 10:33:43] Evolution points updated: 2.0
+[2026-12-03 10:33:43] Evolution effects applied at level 0
+[2026-12-03 10:33:43] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:33:43] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:35:49] Workspace selected: reflection
+[2026-12-03 10:35:49] Mood updated: bright
+[2026-12-03 10:35:49] Evolution points updated: 2.0
+[2026-12-03 10:35:49] Evolution effects applied at level 0
+[2026-12-03 10:35:49] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:35:49] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:49:06] Workspace selected: reflection
+[2026-12-03 10:49:06] Mood updated: bright
+[2026-12-03 10:49:06] Evolution points updated: 2.0
+[2026-12-03 10:49:06] Evolution effects applied at level 0
+[2026-12-03 10:49:06] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 10:49:06] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 10:49:50] Workspace selected: analysis
+[2026-12-03 11:00:03] Workspace selected: reflection
+[2026-12-03 11:00:03] Mood updated: bright
+[2026-12-03 11:00:03] Evolution points updated: 2.0
+[2026-12-03 11:00:03] Evolution effects applied at level 0
+[2026-12-03 11:00:03] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:00:03] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 11:24:28] Workspace selected: reflection
+[2026-12-03 11:24:28] Mood updated: bright
+[2026-12-03 11:24:28] Evolution points updated: 2.0
+[2026-12-03 11:24:28] Evolution effects applied at level 0
+[2026-12-03 11:24:28] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:24:28] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 11:27:00] Workspace selected: analysis
+[2026-12-03 11:27:00] Mood updated: bright
+[2026-12-03 11:27:00] Evolution points updated: 3.0
+[2026-12-03 11:27:00] Evolution effects applied at level 0
+[2026-12-03 11:27:00] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:27:00] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 11:32:14] Workspace selected: reflection
+[2026-12-03 11:32:14] Mood updated: bright
+[2026-12-03 11:32:14] Evolution points updated: 2.0
+[2026-12-03 11:32:14] Evolution effects applied at level 0
+[2026-12-03 11:32:14] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:32:14] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 11:33:26] Workspace selected: reflection
+[2026-12-03 11:33:26] Mood updated: bright
+[2026-12-03 11:33:26] Evolution points updated: 2.0
+[2026-12-03 11:33:26] Evolution effects applied at level 0
+[2026-12-03 11:33:26] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:33:26] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 11:35:12] Workspace selected: reflection
+[2026-12-03 11:35:12] Mood updated: bright
+[2026-12-03 11:35:12] Evolution points updated: 2.0
+[2026-12-03 11:35:12] Evolution effects applied at level 0
+[2026-12-03 11:35:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:35:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 11:38:07] Workspace selected: reflection
+[2026-12-03 11:38:07] Mood updated: bright
+[2026-12-03 11:38:07] Evolution points updated: 2.0
+[2026-12-03 11:38:07] Evolution effects applied at level 0
+[2026-12-03 11:38:07] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 11:38:07] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:00:18] Workspace selected: reflection
+[2026-12-03 12:00:18] Mood updated: bright
+[2026-12-03 12:00:18] Evolution points updated: 2.0
+[2026-12-03 12:00:18] Evolution effects applied at level 0
+[2026-12-03 12:00:18] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:00:18] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:12:41] Workspace selected: reflection
+[2026-12-03 12:12:41] Mood updated: bright
+[2026-12-03 12:12:41] Evolution points updated: 2.0
+[2026-12-03 12:12:41] Evolution effects applied at level 0
+[2026-12-03 12:12:41] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:12:41] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:23:06] Workspace selected: reflection
+[2026-12-03 12:23:06] Mood updated: bright
+[2026-12-03 12:23:06] Evolution points updated: 2.0
+[2026-12-03 12:23:06] Evolution effects applied at level 0
+[2026-12-03 12:23:06] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:23:06] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:23:47] Workspace selected: analysis
+[2026-12-03 12:23:47] Mood updated: bright
+[2026-12-03 12:23:47] Evolution points updated: 4.0
+[2026-12-03 12:23:47] Evolution effects applied at level 0
+[2026-12-03 12:23:47] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:23:47] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:24:32] Workspace selected: analysis
+[2026-12-03 12:24:32] Mood updated: bright
+[2026-12-03 12:24:32] Evolution points updated: 6.0
+[2026-12-03 12:24:32] Evolution effects applied at level 0
+[2026-12-03 12:24:32] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:24:32] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:26:04] Workspace selected: analysis
+[2026-12-03 12:26:04] Mood updated: bright
+[2026-12-03 12:26:04] Evolution points updated: 8.0
+[2026-12-03 12:26:04] Evolution effects applied at level 0
+[2026-12-03 12:26:04] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:26:04] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 12:32:26] Workspace selected: reflection
+[2026-12-03 12:32:26] Mood updated: bright
+[2026-12-03 12:32:26] Evolution points updated: 2.0
+[2026-12-03 12:32:26] Evolution effects applied at level 0
+[2026-12-03 12:32:26] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 12:32:26] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: reflection
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 2.0
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 4.0
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 6.0
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 8.0
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 8.8
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 9.8
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 10.8
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:36:12] Workspace selected: analysis
+[2026-12-03 13:36:12] Mood updated: bright
+[2026-12-03 13:36:12] Evolution points updated: 11.8
+[2026-12-03 13:36:12] Evolution effects applied at level 0
+[2026-12-03 13:36:12] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:36:12] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
+[2026-12-03 13:48:11] Workspace selected: reflection
+[2026-12-03 13:48:11] Mood updated: bright
+[2026-12-03 13:48:11] Evolution points updated: 2.0
+[2026-12-03 13:48:11] Evolution effects applied at level 0
+[2026-12-03 13:48:11] Memory decay: decayed=[], forgotten=[]
+[2026-12-03 13:48:11] Drift applied: {'kindness': 0.7, 'curiosity': 0.9, 'silliness': 0.6, 'calmness': 0.5}
