@@ -10,7 +10,7 @@ Glass-box adaptive cognitive runtime, `.xc` specification interpreter, and Stage
 ## Quickstart (Local / Termux / Linux)
 
 ```bash
-git clone https://github.com
+git clone https://github.com/probablyapigeon/society_art_xembra_termux.git
 cd society_art_xembra_termux
 pip install numpy pytest
 pytest -v                 # Run automated Stage 1–9 verification suite
