@@ -1,0 +1,15 @@
+{
+  "provenance": "User-run Termux verifier; summarized from console output. No terminal transcript or private session data included.",
+  "source_revision": "2264eb854605a797d9d358f426953f1708b7f431",
+  "platform": {"system": "Android", "machine": "aarch64", "python": "3.13.13", "numpy": "2.4.4"},
+  "source_files_matched": 39,
+  "runtime_comparisons_passed": 14,
+  "native_replay_scenarios_passed": 28,
+  "extra_structural_mismatches_caught": ["matrix shape changed without byte change", "matrix dtype changed without byte change"],
+  "lookup_microseconds_order": ["full_fingerprint", "structural_check"],
+  "timing_passes": [
+    {"sessions": 12, "text_turns_per_arm": 864, "help": [12.079, 2.639], "mixed": [10.947, 2.467], "outside": [12.01, 2.604], "withdraw": [12.638, 3.179], "whole_turn_paired_delta_us": {"median": -15.637, "q25": -17.810, "q75": -12.423}},
+    {"sessions": 12, "text_turns_per_arm": 864, "help": [12.156, 2.694], "mixed": [11.036, 2.510], "outside": [12.082, 2.627], "withdraw": [12.734, 3.235], "whole_turn_paired_delta_us": {"median": -16.485, "q25": -18.529, "q75": -12.586}}
+  ],
+  "interactive_forecast": {"forecast": "HELP", "next_text_action": "HELP", "mara_runtime": "abstained_uncertified", "after_restoring_xembra": "HELP"}
+}
